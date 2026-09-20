@@ -43,7 +43,7 @@ My work focused on software testing and quality assurance, including:
 
 ## Repository Contents
 
-- [`FinalReport_ArdaSaritas_A0317221U.pdf`](/Users/ardasaritas/cs4218-project/FinalReport_ArdaSaritas_A0317221U.pdf) - final course report
+- [`FinalReport_ArdaSaritas_A0317221U.pdf`](FinalReport_ArdaSaritas_A0317221U.pdf) - final course report
 
 ## Note
 
